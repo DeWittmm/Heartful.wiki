@@ -1,7 +1,11 @@
-Team: Michael DeWitt, Spencer Lewson, Joel Shaffer. (Assign: Project Owner, ScrumMaster)
+Team: Michael DeWitt, Spencer Lewson, Joel Shaffer. 
 
-Vision and Scope: an overview of what the application will do, who would use it, and what it won't do.
+(Project Owner: , ScrumMaster: )
 
-Low-Fidelity Prototype:  includes rough design mockups and app flow of all of the application screens. (includes most/all features from feature list)
+Vision and Scope:
+Heartful intends to redefine how people look at Medical Data. Empowering the user to easily and quickly look through open sourced medical data and draw simple statistical conclusions (Mean, Variance, etc.). This project is used in conjuncture with a Cal Poly built Pulse Oximeter to offer the user of this product a full stack of information. 
+
+Low-Fidelity Prototype:  
+
 
 REST API:Describe all of the resources the application needs to create or use.
