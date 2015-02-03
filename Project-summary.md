@@ -29,7 +29,8 @@ GET - Statistical Analysis of existing medical data.
 POST - Allows the user to semi-anonymously add their health information to the database.   
 
 
-# Agile Project Tracking Tool: Taiga.io -- log in credentials have been provided to project's current stakeholders.
+# Agile Project Tracking Tool: 
+Taiga.io -- log in credentials have been provided to project's current stakeholders.
 
 
 # Data Sources: 
