@@ -19,12 +19,13 @@ The Heartful webpage will display your blood oximetry data and provide some anal
 REST API: 
 Heartful will leverage existing medical data to give the user an idea of where they stand in relation to others. The API will provide the following capabilities: 
 
-POST - Login User. 
-PUT - Logout User.
- 
+POST/PUT - Login User. Logout User. (Leveraging Django's User for security)
+  
 GET - Statistical Analysis of existing medical data.
+/analysis/{dataset}/avg
 
 POST - Allows the user to semi-anonymously add their health information to the database.   
+
 
 **Agile Project Tracking Tool**: Taiga.io -- log in credentials have been provided to project's current stakeholders.
 
