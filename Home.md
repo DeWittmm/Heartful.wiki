@@ -6,6 +6,8 @@
 
 **Scrum Master**: Joel Shaffer
 
+***
+
 ### Milestone 1
 Summary Wiki: [Project Summary](https://github.com/DeWittmm/Heartful/wiki/Project-summary)
 
