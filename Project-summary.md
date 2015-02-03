@@ -8,7 +8,7 @@ Heartful intends to redefine how people look at Medical Data. Empowering the use
 **Low-Fidelity Prototype**: 
 
 
-![](http://i.imgur.com/DOo2KfP.png)
+![](http://i.imgur.com/EslPbEX.png)
 
 Users will gather blood oximetry data using with their personal blood oximeter.  The blood oximeter will interface with an iPhone, which will relay the information back to the server for storage and aggregation.  Users will be able to query the server for data, analysis, and more.
 
@@ -30,6 +30,7 @@ POST - Allows the user to semi-anonymously add their health information to the d
 
 
 **Data Sources**: 
+
 [opensource.com](http://opensource.com/health)
 
 [data.gov](https://data.cms.gov/Medicare/Inpatient-Prospective-Payment-System-IPPS-Provider/97k6-zzx3)
