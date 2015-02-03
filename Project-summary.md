@@ -1,9 +1,3 @@
-**Team Members**: Michael DeWitt, Spencer Lewson, Joel Shaffer
-
-**Project Owner**: Spencer Lewson
-
-**Scrum Master**: Joel Shaffer
-
 # Vision and Scope: 
 Heartful intends to redefine how people look at Medical Data. Empowering the user to easily and quickly look through open sourced medical data and draw simple statistical conclusions (Mean, Variance, etc.). This project is used in conjunction with a Cal Poly built Pulse Oximeter to offer the user of this product a full stack of information. 
 
