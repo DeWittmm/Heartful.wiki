@@ -26,3 +26,6 @@ Code repository used, and why.
 Other Cloud Services used, and why.
 
 http://www.nickpolet.com/blog/deploying-django-on-aws/1/
+
+** WORKING ENDPOINT **
+http://ec2-52-10-162-213.us-west-2.compute.amazonaws.com/dataTypes/
