@@ -18,19 +18,7 @@ Summary Wiki: [Project Summary](https://github.com/DeWittmm/Heartful/wiki/Projec
 TAIGA Backlog: [jshaffer-heartful/backlog](https://tree.taiga.io/project/jshaffer-heartful/backlog)
 
 ### Milestone 2
-TODO: 
 
+Wiki Page: [Milestone 2](https://github.com/DeWittmm/Heartful/wiki/Milestone-2)
 
-Add a Technical Overview to the wiki explaining the following:
-Coding Language used (front-end/back-end) to build application, and why.
-Cloud Platform used to deploy application, and why.
-API structure, and why.
-Cloud Database used to store application data, and why.
-Code repository used, and why.
-Other Cloud Services used, and why.
-
-http://www.nickpolet.com/blog/deploying-django-on-aws/1/
-
-** WORKING ENDPOINT **
-
-http://ec2-52-10-162-213.us-west-2.compute.amazonaws.com/dataTypes/
+Working Milestone 2 Endpoint: [Heartful M2](http://ec2-52-10-162-213.us-west-2.compute.amazonaws.com/dataTypes/)
