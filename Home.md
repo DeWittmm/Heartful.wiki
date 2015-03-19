@@ -12,6 +12,10 @@
 
 [Heartful API Documentation](http://docs.heartful.apiary.io/#reference)
 
+### Pulse iOS App
+
+[Pulse] (https://github.com/DeWittmm/pulse)
+
 ### Milestone 1
 Summary Wiki: [Project Summary](https://github.com/DeWittmm/Heartful/wiki/Project-summary)
 
